@@ -1,0 +1,175 @@
+%-------------------------------------------------------------------------------
+% CV de Charles-Olivier Côté
+% Gabarit : « Sarvesh Parab's Résumé » (Overleaf, CC BY 4.0),
+% basé sur la classe resume.cls du gabarit « Medium Length CV ».
+% Compilation : pdflatex cv.tex
+%-------------------------------------------------------------------------------
+\documentclass{resume} % Classe personnalisée resume.cls (même dossier)
+
+\usepackage{iftex}
+\ifPDFTeX % pdflatex (Overleaf par défaut)
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+  \usepackage{lmodern}
+\else % xelatex / lualatex / tectonic
+  \usepackage{fontspec}
+\fi
+\usepackage[french]{babel}
+\usepackage[left=0.75in,top=0.6in,right=0.75in,bottom=0.6in]{geometry}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+
+% Une entrée : titre en gras, date à droite, lieu en italique en dessous
+\newcommand{\entree}[3]{{\bf #1} \hfill {\em #2} \\ #3}
+
+\name{Charles-Olivier Côté}
+\address{\href{mailto:charlesocote10@gmail.com}{charlesocote10@gmail.com}}
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%	ÉTUDES
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Études}
+
+\entree{Maîtrise en études internationales -- commerce international et investissement}{En cours}{École d’études internationales, Université Laval, Québec, Canada}
+
+\entree{Baccalauréat intégré en économie et politique}{2025}{Université Laval, Québec, Canada}
+
+\entree{Technique en comptabilité et gestion}{2021}{Cégep de Sainte-Foy, Québec}
+
+\entree{Sport-études baseball}{2018}{École secondaire Cardinal-Roy, Québec}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	EXPÉRIENCES PERTINENTES
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Expériences pertinentes}
+
+\entree{Tuteur en économique}{Depuis 2024}{Cégep de Sainte-Foy, Québec}
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Accompagne des élèves de sciences humaines vers la réussite dans leur cours d’introduction à l’économie globale.
+\end{itemize}
+
+\entree{Technicien en information}{Depuis 2023}{Québec 511, Ministère des Transports et de la Mobilité durable, Québec}
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Communique les informations pertinentes sur la circulation et la congestion du Québec métropolitain.
+    \item Synthétise les demandes des journalistes et les transmet aux relationnistes du MTMD.
+    \item Saisit les entraves liées aux travaux de la province de Québec.
+    \item Webmestre du compte X de Québec 511 pour la région métropolitaine de Québec.
+\end{itemize}
+
+\entree{Technicien administratif}{2021 -- 2022}{Dronexperts, Québec}
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Responsable de la comptabilité quotidienne et des tâches administratives de l’entreprise.
+    \item Commis à la logistique et à la gestion de l’inventaire avec l’acheteur.
+\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	TRAVAUX DE RECHERCHE
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Travaux de recherche pertinents}
+\vspace{-1.25em}
+\item \textbf{IDE, distribution des revenus et inégalités dans les pays en développement : une lecture conditionnelle des cas africains et asiatiques} \hfill {\em Hiver 2026} \\
+      Commerce international, travail et développement durable, Université Laval
+\item \textbf{Levier géoéconomique et sécurité industrielle : le Canada, les aimants permanents et la révision de l’ACEUM} \hfill {\em Hiver 2026} \\
+      Séminaire sur l’intégration économique nord-américaine, Université Laval
+\item \textbf{Projet d’intégration : l’Union européenne et la gestion des migrations climatiques sur l’île de Lampedusa} \hfill {\em Automne 2025} \\
+      Initiation à la méthode interdisciplinaire, Université Laval
+\item \textbf{Investissements chinois et souveraineté nationale : entre croissance économique et influence politique au Kenya} \hfill {\em Hiver 2025} \\
+      Séminaire d’intégration, Université Laval
+\item \textbf{L’origine des mouvements sécessionnistes dans l’Est de l’Ukraine} \hfill {\em Hiver 2025} \\
+      Géographie politique, Université Laval
+\item \textbf{Stratégie électorale : Parti conservateur du Canada} \hfill {\em Automne 2024} \\
+      Le comportement électoral au Québec et au Canada, Université Laval. Élaboration d’une stratégie électorale pour le Parti conservateur du Canada en vue des élections de 2025.
+\item \textbf{État des connaissances : État islamique, Province du Sinaï -- Égypte} \hfill {\em Hiver 2024} \\
+      Terrorisme, Université Laval
+\item \textbf{Vers une résurgence du terrorisme en Occident ? Le cas de l’écoterrorisme} \hfill {\em Hiver 2024} \\
+      Terrorisme, Université Laval. Note de synthèse sur la situation actuelle de l’écoterrorisme au Canada et aux États-Unis.
+\item \textbf{Analyse comparative des impacts de la gestion de l’offre entre le Canada et les États-Unis}\hfil\penalty50\hskip2em\hbox{}\nobreak\hfill {\em Hiver 2023} \\
+      Relation économique Canada--États-Unis, Université Laval
+\item \textbf{L’ordre multiplexe et ses impacts sur la relation russo-ukrainienne} \hfill {\em Hiver 2023} \\
+      Relations internationales et défis de la mondialisation, Université Laval
+\item \textbf{Analyse de stratégie de communication} \hfill {\em Automne 2022} \\
+      Communication politique, Université Laval. Analyse de la stratégie de communication de Québec forte et fière lors de sa victoire de 2021, parti mené par Bruno Marchand.
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	COMPÉTENCES
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Compétences particulières}
+
+\begin{tabular}{ @{} >{\bfseries}l @{\hspace{4ex}} p{0.72\textwidth} }
+Langues & Français (expert), anglais (avancé) \\
+\end{tabular}
+
+\textbf{Perfectionnement}
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Séminaire sur l’intégration économique nord-américaine, Université Laval, 2026
+    \item Commerce international, travail et développement durable, Université Laval, 2026
+    \item L’ambiguïté stratégique des alliés et partenaires de Washington face à la mutation de l’ordre international, Université Laval, 2024
+    \item Environnement économique international, Université Laval, 2024
+    \item Relation économique Canada--États-Unis, Université Laval, 2023
+\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	AUTRES EXPÉRIENCES
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Autres expériences de travail}
+
+\entree{Commis fruits et légumes}{2017 -- 2021}{Métro Saint-Émile, Québec}
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Responsable de la gestion du département des fruits et légumes les fins de semaine.
+\end{itemize}
+
+\entree{Marqueur}{2014 -- 2016}{Organisation de baseball de la Haute-Saint-Charles, Québec}
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Rédaction des rapports de partie et saisie des statistiques.
+\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	ACTIVITÉS ET ENGAGEMENTS
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Activités et engagements sociaux}
+
+\entree{Chroniqueur historique}{Automne 2023}{CHYZ 94,3, radio universitaire, Université Laval}
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Chroniques sur des faits d’armes héroïques invraisemblables.
+\end{itemize}
+
+\entree{Chasseur de balles, Coupe Banque Nationale}{2015 -- 2016}{Canonnier de Québec, Québec}
+\begin{itemize}
+    \itemsep -3pt {}
+    \item À la disposition d’une joueuse de tennis de renommée internationale pendant la Coupe Banque Nationale.
+\end{itemize}
+
+\entree{Restauration du stade municipal de Québec}{Été 2014}{Canonnier de Québec, Québec}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	DISTINCTIONS
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Bourses et distinctions}
+
+\entree{Meilleure amélioration}{2016}{Gala de la reconnaissance 2016 : nommé joueur de baseball s’étant le plus amélioré parmi mes coéquipiers de troisième secondaire.}
+
+\end{rSection}
+
+\end{document}
